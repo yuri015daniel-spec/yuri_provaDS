@@ -1,0 +1,42 @@
+.fundo-cinza{
+    background-color: #333333;
+}
+
+.topo{
+    padding: 20px; /* margem interna*/
+    color: #d1d1d1; /* cor da fonte*/
+    font-family: 'Courier New', Courier, monospace; /* estilo da fonte*/
+    text-align: center; /* alinhamento do texto*/
+    font-size: 1.2em; /*tamanho da fonte*/
+}
+
+.letra-logo{
+    color: rgb(146, 205, 251);
+}
+
+.menu-fluido{
+    border-top: 1px solid #4e4e4e;/* borda superior */
+}
+
+.menu{
+    display: flex;
+}
+
+.menu li{
+    list-style: none;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.menu li a{
+    color: #ffffff;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+}
+
+.menu li a:hover{
+    background-color:  rgb(146, 205, 251);
+    transition: 0.5s;
+}
+
